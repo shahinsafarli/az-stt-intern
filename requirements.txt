@@ -1,0 +1,22 @@
+# Core ML
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers>=4.40.0
+datasets>=2.19.0
+accelerate>=0.27.0
+evaluate>=0.4.1
+
+# Audio
+librosa>=0.10.1
+soundfile>=0.12.1
+
+# ASR metrics
+jiwer>=3.0.3
+
+# Plotting
+matplotlib>=3.8.0
+
+# Utilities
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
